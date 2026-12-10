@@ -19,5 +19,6 @@ Entregable de integración cliente-servidor en TypeScript y Node.js con manejo c
 ## Instalación y Ejecución
 
 1. Instalar dependencias:
+
    ```bash
    npm install
